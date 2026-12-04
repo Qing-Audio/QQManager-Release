@@ -1,0 +1,55 @@
+## QQ管理器 / QQ Manager
+
+从同一个窗口查看子青的音频软件和插件、阅读介绍与更新记录，下载并校验适合本机的安装文件。QQ爸爸从管理器里的百度网盘入口领取。
+
+Browse Ziqing’s audio tools and plug-ins, read their release notes, and download and verify packages for your platform. To get QQ Daddy, use the Baidu Netdisk entry in the manager.
+
+![QQ管理器 Windows 产品页 / QQ Manager on Windows](images/QQManager-1.0.17.png)
+
+## 软件许可 / License
+
+QQ管理器是免费的闭源软件。此处提供编译好的程序与安装说明。目录内各款产品使用各自随附的许可。
+
+QQ Manager is free to use and its source is private. This page distributes its compiled applications and installation guides. Each listed product has its own license.
+
+## 下载与安装 / Download and installation
+
+1.0.17 · 2026-12-04
+
+| 平台 / Platform | 文件 / Download |
+| --- | --- |
+| Windows x64 独立程序 | [QQManager-1.0.17-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.17/QQManager-1.0.17-Windows-x64.exe) |
+| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.17-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.17/QQManager-1.0.17-macOS-Universal.dmg) |
+| 中文安装说明 | [QQManager-1.0.17-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.17/QQManager-1.0.17-Guide-ZH.txt) |
+| English installation guide | [QQManager-1.0.17-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.17/QQManager-1.0.17-Guide-EN.txt) |
+
+Windows 双击 EXE。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
+
+On Windows, run the EXE. On Mac, open the DMG and drag the app to Applications. Quit the old version before replacing it. This Mac build is not notarized by Apple, so first launch may require confirmation in Privacy & Security. The app reports when it cannot confirm the latest version. Baidu Netdisk is also available from the manager.
+
+## 版本记录 / Version history
+
+| 版本 / Version | 中文 | English |
+| --- | --- | --- |
+| 1.0.0 | 首个 Windows 版支持下载、校验、安装和导入安装包。 | First Windows manager with downloads, verification, installation and package import. |
+| 1.0.1 | 增加产品更新提示、本机版本对照和版本记录。 | Added product update checks, installed version comparisons and release notes. |
+| 1.0.2 | 增加图文介绍、说明书和网盘入口，并支持清理整个下载目录。 | Added product illustrations, manuals, a cloud drive entry and full download-folder cleanup. |
+| 1.0.3 | 留有 Windows 交付程序，现有记录未单列该版本的变更。 | A Windows build was delivered. Individual changes were not documented. |
+| 1.0.4 | 更新网盘下载入口和界面提示。 | Updated the cloud download entry and interface prompts. |
+| 1.0.5 | 产品页先显示中文名，再显示英文名和介绍。 | The product page shows Chinese names first, followed by English names and descriptions. |
+| 1.0.6 | 更新呼吸处理工具 ARA 版的人声波形配图。 | Updated the vocal waveform illustration for the ARA breath editor. |
+| 1.0.7 | 测试阶段讨论了管理器自身更新。 | Self-update checking was discussed during testing. |
+| 1.0.8 | 采用审核后的产品文案，呼吸处理工具独立版排在 ARA 版前面。 | Integrated the approved product descriptions and listed the standalone breath editor before its ARA edition. |
+| 1.0.9 | 改名 QQ管理器，收录拍速节拍器，并显示产品的各平台格式。 | Renamed the app to QQ Manager, added Qing Tap Tempo and listed platform-specific product formats. |
+| 1.0.10 | 加入「关于」、作者主页和交流群，下载入口标明 GitHub。 | Added About, creator profiles and QQ groups, and labeled the GitHub download action. |
+| 1.0.11 | DB-5035 的介绍鸣谢 UI 设计者糖少主。 | The DB-5035 article credits its UI designer, 糖少主. |
+| 1.0.12 | 精简群说明，只在一群标注已满。 | Simplified group labels and marked the first group as full. |
+| 1.0.13 | 「关于」展示作者各平台的头像和账号。 | About shows the creator’s profile images and account IDs. |
+| 1.0.14 | 增加自愿支持作者的入口。 | Added an optional creator-support entry. |
+| 1.0.15 | 更新「支持作者」说明，用户选定此版为 Stable。 | Updated the support message. The author designated this version Stable. |
+| 1.0.16 | QQ爸爸介绍开头明确要求先把随包的 Agent 使用指南交给 Agent 完整阅读。首次提供独立 Mac 程序，与 Windows 共用文案。 | The QQ Daddy introduction now tells users to give the bundled guide to their agent before any project work. First standalone Mac app, sharing product copy with Windows. |
+| 1.0.17 | 管理器同时核对 GitHub 和百度网盘版本，在首页显示当前状态和新版下载入口。 | The manager checks GitHub and Baidu Netdisk for its own releases, displays the result on the home screen and links to new versions. |
+
+## 历史版本 / Previous releases
+
+[查看全部发行版本 / Browse all releases](https://github.com/Qing-Audio/QQManager-Release/releases)
