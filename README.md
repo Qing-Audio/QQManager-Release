@@ -4,11 +4,11 @@
 
 Browse Ziqing’s audio tools and plug-ins, read their release notes, and download and verify packages for your platform. To get QQ Daddy, use the Baidu Netdisk entry in the manager.
 
-新版支持一键卸载。选中已安装的软件或插件，点「卸载」，核对产品名称后确认。Windows 会调用产品卸载程序或移除该产品的文件，Mac 将选中产品的程序和插件移到废纸篓。
+选中已安装的软件或插件，点「卸载」，核对产品名称后确认。Windows 会调用产品卸载程序或移除该产品的文件，Mac 将选中产品的程序和插件移到废纸篓。
 
 To uninstall a product, select it, click 卸载 (Uninstall) and confirm the name. Windows runs the product uninstaller or removes its files. On Mac, its applications and plug-ins move to the Trash.
 
-![QQ管理器 Windows 产品页 / QQ Manager on Windows](images/QQManager-1.0.18.png)
+![QQ管理器 Windows 产品页 / QQ Manager on Windows](images/QQManager-1.0.20.png)
 
 ## 软件许可 / License
 
@@ -18,14 +18,14 @@ QQ Manager is free to use and its source is private. This page distributes its c
 
 ## 下载与安装 / Download and installation
 
-1.0.18 Stable · 2026-12-04
+1.0.20 · 2026-12-05
 
 | 平台 / Platform | 文件 / Download |
 | --- | --- |
-| Windows x64 独立程序 | [QQManager-1.0.18-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.18/QQManager-1.0.18-Windows-x64.exe) |
-| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.18-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.18/QQManager-1.0.18-macOS-Universal.dmg) |
-| 中文安装说明 | [QQManager-1.0.18-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.18/QQManager-1.0.18-Guide-ZH.txt) |
-| English installation guide | [QQManager-1.0.18-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.18/QQManager-1.0.18-Guide-EN.txt) |
+| Windows x64 独立程序 | [QQManager-1.0.20-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.20/QQManager-1.0.20-Windows-x64.exe) |
+| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.20-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.20/QQManager-1.0.20-macOS-Universal.dmg) |
+| 中文安装说明 | [QQManager-1.0.20-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.20/QQManager-1.0.20-Guide-ZH.txt) |
+| English installation guide | [QQManager-1.0.20-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.20/QQManager-1.0.20-Guide-EN.txt) |
 
 Windows 双击 EXE。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
 
@@ -54,6 +54,8 @@ On Windows, run the EXE. On Mac, open the DMG and drag the app to Applications. 
 | 1.0.16 | QQ爸爸介绍开头明确要求先把随包的 Agent 使用指南交给 Agent 完整阅读。首次提供独立 Mac 程序，与 Windows 共用文案。 | The QQ Daddy introduction now tells users to give the bundled guide to their agent before any project work. First standalone Mac app, sharing product copy with Windows. |
 | 1.0.17 | 管理器同时核对 GitHub 和百度网盘版本，在首页显示当前状态和新版下载入口。 | The manager checks GitHub and Baidu Netdisk for its own releases, displays the result on the home screen and links to new versions. |
 | 1.0.18 Stable | 在产品页卸载已安装的软件与插件，按产品识别套装组件，并刷新安装状态。 | Uninstall installed apps and plug-ins from their product pages, with product-specific component matching and refreshed installation status. |
+| 1.0.19 | QQ爸爸更新到 1.4.43，列出各组件版本。超级压缩介绍补充了延迟、谐波失真和适用场景。 | Updated QQ Daddy to 1.4.43 and listed the bundled component versions. The Super Compression page explains latency, harmonic distortion and intended use. |
+| 1.0.20 | QQ爸爸的产品介绍只讲用途和用法。随包组件版本可在「版本更新记录」查看。 | The QQ Daddy introduction now focuses on what the tools do and how to use them. Bundled component versions are listed in version history. |
 
 ## 历史版本 / Previous releases
 
