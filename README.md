@@ -4,6 +4,14 @@
 
 Browse Ziqing’s audio tools and plug-ins, read their release notes, and download and verify packages for your platform. To get QQ Daddy, use the Baidu Netdisk entry in the manager.
 
+装了 QQ爸爸，怎么知道这次该下什么？选 Lite 版，只看 Lite 有没有更新。选完整版，管理器会分别列出本体和分轨资源的版本。要是只更新了本体，就不用再下好几个 GB 的分轨资源。
+
+For QQ Daddy Lite, the manager checks only Lite. For Full, it lists the app and stem resource versions separately. When only the app changes, you can skip downloading several gigabytes of resources again.
+
+超级压缩和超级多段压缩现在放在同一页。安装包只需下载一次，想装哪款就勾选哪款，两款都要也可以一起装。
+
+Super Compression and Super Multiband Compression now share a page. Download one installer and choose either plug-in or both.
+
 选中已安装的软件或插件，点「卸载」，核对产品名称后确认。Windows 会调用产品卸载程序或移除该产品的文件，Mac 将选中产品的程序和插件移到废纸篓。
 
 To uninstall a product, select it, click 卸载 (Uninstall) and confirm the name. Windows runs the product uninstaller or removes its files. On Mac, its applications and plug-ins move to the Trash.
@@ -12,7 +20,7 @@ To uninstall a product, select it, click 卸载 (Uninstall) and confirm the name
 
 Click Check for updates to refresh product descriptions and version history. If GitHub is unreachable, the manager tries a free mirror. If the mirror is also unavailable, download QQManager-product-info.json from the 管理器资料 folder on Baidu Netdisk. Choose 版本更新记录 → 导入产品资料 to import it for offline reading.
 
-![QQ管理器 Windows 产品页 / QQ Manager on Windows](images/QQManager-1.0.21.png)
+![QQ管理器 Windows 超级压缩系列 / Super Compression Series in QQ Manager for Windows](images/QQManager-1.0.27.png)
 
 ## 软件许可 / License
 
@@ -22,18 +30,18 @@ QQ Manager is free to use and its source is private. This page distributes its c
 
 ## 下载与安装 / Download and installation
 
-1.0.21 Stable · 2026-12-05
+1.0.27 Stable · 2026-12-13
 
 | 平台 / Platform | 文件 / Download |
 | --- | --- |
-| Windows x64 独立程序 | [QQManager-1.0.21-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.21/QQManager-1.0.21-Windows-x64.exe) |
-| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.21-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.21/QQManager-1.0.21-macOS-Universal.dmg) |
-| 中文安装说明 | [QQManager-1.0.21-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.21/QQManager-1.0.21-Guide-ZH.txt) |
-| English installation guide | [QQManager-1.0.21-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.21/QQManager-1.0.21-Guide-EN.txt) |
+| Windows x64 独立程序 | [QQManager-1.0.27-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.27/QQManager-1.0.27-Windows-x64.exe) |
+| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.27-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.27/QQManager-1.0.27-macOS-Universal.dmg) |
+| 中文安装说明 | [QQManager-1.0.27-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.27/QQManager-1.0.27-Guide-ZH.txt) |
+| English installation guide | [QQManager-1.0.27-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.27/QQManager-1.0.27-Guide-EN.txt) |
 
-Windows 双击 EXE。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
+Windows x64 使用 .NET Framework 4.x，双击 EXE 即可运行。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
 
-On Windows, run the EXE. On Mac, open the DMG and drag the app to Applications. Quit the old version before replacing it. This Mac build is not notarized by Apple, so first launch may require confirmation in Privacy & Security. The app reports when it cannot confirm the latest version. Baidu Netdisk is also available from the manager.
+On Windows x64, run the EXE with .NET Framework 4.x. On Mac, open the DMG and drag the app to Applications. Quit the old version before replacing it. This Mac build is not notarized by Apple, so first launch may require confirmation in Privacy & Security. The app reports when it cannot confirm the latest version. Baidu Netdisk is also available from the manager.
 
 ## 版本记录 / Version history
 
@@ -61,6 +69,12 @@ On Windows, run the EXE. On Mac, open the DMG and drag the app to Applications. 
 | 1.0.19 | QQ爸爸更新到 1.4.43，列出各组件版本。超级压缩介绍补充了延迟、谐波失真和适用场景。 | Updated QQ Daddy to 1.4.43 and listed the bundled component versions. The Super Compression page explains latency, harmonic distortion and intended use. |
 | 1.0.20 | QQ爸爸的产品介绍只讲用途和用法。随包组件版本可在「版本更新记录」查看。 | The QQ Daddy introduction now focuses on what the tools do and how to use them. Bundled component versions are listed in version history. |
 | 1.0.21 Stable | 产品介绍和逐版日志可独立更新。支持免费镜像和从网盘取得的签名资料。 | Product copy and version history refresh independently through a mirror or a signed offline download. |
+| 1.0.22 | Windows 开始支持在本机检查 QQ爸爸的安装文件，找出可以继续用的分轨资源。 | Windows can check QQ Daddy files offline and identify reusable stem separation resources. |
+| 1.0.23 | QQ爸爸增加离线编辑和实时 MCP 支持表，Windows 可分别查看本体和分轨资源的下载说明。 | QQ Daddy now lists offline editing and live MCP support, with separate Windows download instructions for the app and stem resources. |
+| 1.0.24 | QQ爸爸完整版分别检查本体和分轨资源。Mac 首装用通用整合包，更新时按需下载。两款超级压缩共用一个安装包。 | QQ Daddy Full checks the app and stem resources separately. Mac users start with a universal bundle and download only the components they need later. Both compressors share one installer. |
+| 1.0.25 | QQ爸爸列出还缺哪些文件。管理器能识别网盘里超级压缩系列的新旧文件夹名，并增加产品资料的备用下载地址。 | QQ Daddy lists missing downloads. The manager recognizes both old and new compression suite folder names on Baidu and has an additional fallback for product information. |
+| 1.0.26 | 两款压缩器合到一个目录项里，用两个标签页查看。检查更新和下载安装包只需一次。 | The two compressors share a single catalog entry with two tabs, one update check and one download. |
+| 1.0.27 Stable | 超级压缩和超级多段压缩在同一页上下排列，共用一个安装和更新入口，说明书和卸载仍可分开选。选 QQ爸爸 Lite 时只检查 Lite，即使同时装了完整版，也不会提示下载分轨资源。 | Both compressors appear together on one page with one install and update action. Each keeps its own manual and uninstall option. Selecting QQ Daddy Lite checks only Lite, even when Full is installed, and never prompts for stem resources. |
 
 ## 历史版本 / Previous releases
 
