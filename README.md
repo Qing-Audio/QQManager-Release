@@ -4,13 +4,23 @@
 
 Browse Ziqing’s audio tools and plug-ins, read their release notes, and download and verify packages for your platform. To get QQ Daddy, use the Baidu Netdisk entry in the manager.
 
+Mac 安装 QQ爸爸时提示「没有访问许可」，怎么办？先看弹窗里写的是哪个文件夹。在 QQ爸爸的介绍页或安装图解第 3 步，按文件夹名称点对应的按钮。完整版和 Lite 版都能用。
+
+- **应用程序**　点「改安装位置」，复制 `~/Applications`，粘贴到安装器的「应用所在文件夹」一栏，再点「安装」。
+- **VST3 或 Components**　保留主程序原来的位置。点「检查旧插件」，按提示在访达里找出 QQ爸爸的旧插件，备份后重新安装。共用电脑请先联系管理员。管理器不会改动文件夹权限。
+
+If macOS denies access while installing QQ Daddy Full or Lite, check the folder named in the alert. Choose the matching button on the QQ Daddy page or in step 3 of the installation guide.
+
+- **Applications** — Click 改安装位置, copy `~/Applications` into the app destination field and click Install.
+- **VST3 or Components** — Keep the app location. Click 检查旧插件 and follow the guide to find and back up the old QQ Daddy plug-ins in Finder before reinstalling. On a shared Mac, contact your administrator first. QQ Manager leaves folder permissions unchanged.
+
 第一次装 QQ爸爸，网盘里哪几个文件要下？选好完整版或 Lite 版，Windows 点「安装图解 ↓」，Mac 点「下载与安装图解 ↓」。图里打勾的就是 Windows 用户要下的文件。点图解里的目录链接，去百度网盘下载，再手动安装。
 
 Which files do I need for QQ Daddy? Choose Full or Lite, then click 安装图解 ↓ on Windows or 下载与安装图解 ↓ on Mac. The Windows diagram marks the files to select. Follow the folder links, download the files from Baidu Netdisk and run the installer yourself.
 
-Windows 装完整版，记得把分轨资源安装器和 StemResources 文件夹放在一起，里面的 ZIP 不用解压。Mac 第一次装完整版，只下 Complete 整合包。已经装过的朋友先看哪一项需要更新。Windows 版还修复了重新打开窗口后，核对分轨资源时可能报错的问题。
+Windows 装完整版，记得把分轨资源安装器和 StemResources 文件夹放在一起，里面的 ZIP 不用解压。Mac 第一次装完整版，只下 Complete 整合包。已经装过的朋友先看哪一项需要更新。
 
-For QQ Daddy Full on Windows, keep the Resources installer next to the StemResources folder. Leave the ZIP files inside it compressed. For a first Full installation on Mac, download only Complete. If you already have Full, check which component needs updating first. This release also fixes a Windows error that could occur when checking stem resources after reopening the window.
+For QQ Daddy Full on Windows, keep the Resources installer next to the StemResources folder. Leave the ZIP files inside it compressed. For a first Full installation on Mac, download only Complete. If you already have Full, check which component needs updating first.
 
 DB-5035 现在可以直接在管理器里下载安装。升级前先保存工程、退出宿主。Mac 用户记得选上旧工程用的插件格式。要是同一种格式装了两份，管理器会提醒你检查。想看怎么用，点插件里的 HELP。
 
@@ -50,14 +60,14 @@ QQ Manager is free to use and its source is private. This page distributes its c
 
 ## 下载与安装 / Download and installation
 
-1.0.32 Stable · 2026-12-15
+1.0.33 Stable · 2026-12-15
 
 | 平台 / Platform | 文件 / Download |
 | --- | --- |
-| Windows x64 独立程序 | [QQManager-1.0.32-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.32/QQManager-1.0.32-Windows-x64.exe) |
-| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.32-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.32/QQManager-1.0.32-macOS-Universal.dmg) |
-| 中文安装说明 | [QQManager-1.0.32-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.32/QQManager-1.0.32-Guide-ZH.txt) |
-| English installation guide | [QQManager-1.0.32-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.32/QQManager-1.0.32-Guide-EN.txt) |
+| Windows x64 独立程序 | [QQManager-1.0.33-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.33/QQManager-1.0.33-Windows-x64.exe) |
+| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.33-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.33/QQManager-1.0.33-macOS-Universal.dmg) |
+| 中文安装说明 | [QQManager-1.0.33-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.33/QQManager-1.0.33-Guide-ZH.txt) |
+| English installation guide | [QQManager-1.0.33-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.33/QQManager-1.0.33-Guide-EN.txt) |
 
 Windows x64 使用 .NET Framework 4.x，双击 EXE 即可运行。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
 
@@ -100,6 +110,7 @@ On Windows x64, run the EXE with .NET Framework 4.x. On Mac, open the DMG and dr
 | 1.0.30 Stable | QQ爸爸的 Agent ZIP 和使用说明书现在会自动核对。管理器会查安装目录、下载目录和你选过的资料目录。两份文件分开检查，只缺一份就只提醒下载那一份。点「已是最新」能直接找到本机文件。切换完整版和 Lite 版时，管理器会按各自的清单重新核对。 | QQ Manager automatically checks the QQ Daddy Agent ZIP and manual in the installation folder, Downloads and any folder you selected. Each file is checked separately. Click a current file to reveal it on your computer. When you switch between Full and Lite, the manager checks against that edition’s file list. |
 | 1.0.31 Stable | QQ爸爸的安装包旁边增加了 Agent ZIP 按钮。选好完整版或 Lite 版，点按钮就能打开对应的百度网盘目录。缺文件时显示「下载 Agent ZIP」，版本不符时显示「更新 Agent ZIP」。 | QQ Daddy now has an Agent ZIP button next to the installer. It opens the Baidu folder for the selected edition and indicates whether to download or update the ZIP. |
 | 1.0.32 Stable | QQ爸爸介绍下方增加下载与安装图解。按系统和所选版本标出要下载的文件，分开说明初装、更新和 Agent ZIP 的用法。 | The QQ Daddy page now shows an illustrated guide to Baidu downloads, manual installation, updates and the Agent ZIP for the selected edition and platform. |
+| 1.0.33 Stable | QQ爸爸在 Mac 上安装时报没有访问许可，按弹窗里的目录名查原因。主程序可以复制个人安装路径，VST3 和 AU 可逐个打开目录，按提示备份旧插件、重装和检查。 | QQ Daddy now distinguishes Mac app-folder errors from VST3 and AU permissions. Copy the personal app path or open each plug-in folder in Finder and follow the backup, reinstall and verification steps. |
 
 ## 历史版本 / Previous releases
 
