@@ -4,6 +4,10 @@
 
 Browse Ziqing’s audio tools and plug-ins, read their release notes, and download and verify packages for your platform. To get QQ Daddy, use the Baidu Netdisk entry in the manager.
 
+插件护士的配图现在能看清处理前后的频谱和波形。选「插件护士」，点「阅读完整介绍」，可以逐条查看 13 项功能。超级压缩系列把全频压缩和分段压缩放在同一页，说明各自怎样处理峰值、分频和使用侧链。Windows 第一次打开时，请点「检查产品更新」加载新版介绍。也可以按下面的方法从网盘导入资料。
+
+The new ChainScope image shows the spectrum and waveform before and after processing. Select ChainScope and open its full description to see all 13 features. Both compressors share a page covering peak control, frequency bands and sidechains. On first launch in Windows, check for updates to load the new descriptions or import the product information from Baidu Netdisk as described below.
+
 Mac 安装 QQ爸爸时提示「没有访问许可」，怎么办？先看弹窗里写的是哪个文件夹。在 QQ爸爸的介绍页或安装图解第 3 步，按文件夹名称点对应的按钮。完整版和 Lite 版都能用。
 
 - **应用程序**　点「改安装位置」，复制 `~/Applications`，粘贴到安装器的「应用所在文件夹」一栏，再点「安装」。
@@ -60,14 +64,14 @@ QQ Manager is free to use and its source is private. This page distributes its c
 
 ## 下载与安装 / Download and installation
 
-1.0.33 Stable · 2026-12-15
+1.0.34 Stable · 2026-12-17
 
 | 平台 / Platform | 文件 / Download |
 | --- | --- |
-| Windows x64 独立程序 | [QQManager-1.0.33-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.33/QQManager-1.0.33-Windows-x64.exe) |
-| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.33-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.33/QQManager-1.0.33-macOS-Universal.dmg) |
-| 中文安装说明 | [QQManager-1.0.33-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.33/QQManager-1.0.33-Guide-ZH.txt) |
-| English installation guide | [QQManager-1.0.33-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.33/QQManager-1.0.33-Guide-EN.txt) |
+| Windows x64 独立程序 | [QQManager-1.0.34-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.34/QQManager-1.0.34-Windows-x64.exe) |
+| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.34-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.34/QQManager-1.0.34-macOS-Universal.dmg) |
+| 中文安装说明 | [QQManager-1.0.34-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.34/QQManager-1.0.34-Guide-ZH.txt) |
+| English installation guide | [QQManager-1.0.34-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.34/QQManager-1.0.34-Guide-EN.txt) |
 
 Windows x64 使用 .NET Framework 4.x，双击 EXE 即可运行。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
 
@@ -111,6 +115,7 @@ On Windows x64, run the EXE with .NET Framework 4.x. On Mac, open the DMG and dr
 | 1.0.31 Stable | QQ爸爸的安装包旁边增加了 Agent ZIP 按钮。选好完整版或 Lite 版，点按钮就能打开对应的百度网盘目录。缺文件时显示「下载 Agent ZIP」，版本不符时显示「更新 Agent ZIP」。 | QQ Daddy now has an Agent ZIP button next to the installer. It opens the Baidu folder for the selected edition and indicates whether to download or update the ZIP. |
 | 1.0.32 Stable | QQ爸爸介绍下方增加下载与安装图解。按系统和所选版本标出要下载的文件，分开说明初装、更新和 Agent ZIP 的用法。 | The QQ Daddy page now shows an illustrated guide to Baidu downloads, manual installation, updates and the Agent ZIP for the selected edition and platform. |
 | 1.0.33 Stable | QQ爸爸在 Mac 上安装时报没有访问许可，按弹窗里的目录名查原因。主程序可以复制个人安装路径，VST3 和 AU 可逐个打开目录，按提示备份旧插件、重装和检查。 | QQ Daddy now distinguishes Mac app-folder errors from VST3 and AU permissions. Copy the personal app path or open each plug-in folder in Finder and follow the backup, reinstall and verification steps. |
+| 1.0.34 Stable | 插件护士换上了能看清处理前后频谱和波形的配图。点「阅读完整介绍」可查看 13 项功能。超级压缩和超级分段压缩在同一页介绍全频与分段处理、削峰、限幅和侧链。联网检查更新即可获取新版文字。 | The new ChainScope image shows the spectrum and waveform before and after processing. Open the full description to see all 13 features. One page covers both compressors, including full-band and multiband processing, clipping, limiting and sidechains. Check for updates online to load the revised text. |
 
 ## 历史版本 / Previous releases
 
