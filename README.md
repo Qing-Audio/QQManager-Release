@@ -4,6 +4,10 @@
 
 Browse Ziqing’s audio tools and plug-ins, read their release notes, and download and verify packages for your platform. To get QQ Daddy, use the Baidu Netdisk entry in the manager.
 
+录音时要给歌手看词，在左侧选「QQ提词器」。它跟着工程显示拍点、当前句和下一句。主唱、和声可以分开排。歌手可以用独立屏幕，也可以在同一局域网内用手机扫码看词。
+
+Select QQ Lyric Cue in the sidebar to display lyrics for a recording session. Beats and lines follow the project, with separate parts for lead and backing vocals. Singers can see the current and next lines on a second display or scan a QR code on a phone on the same local network.
+
 Mac 和 Windows 现在都在左边选产品，在右边看介绍、配图和版本记录，下载和安装按钮在下方。打开 QQ爸爸，先选完整版或 Lite 版，就能看到自己需要下载的文件。用 Agent 的朋友，记得另下对应版本的《请把这个喂给agent.zip》。
 
 On Mac and Windows, choose a product on the left, read its description and release notes on the right, and use the download and installation buttons below. Select Full or Lite on the QQ Daddy page to see which files you need. If you use an Agent, also download the matching 请把这个喂给agent.zip for your edition.
@@ -64,14 +68,18 @@ QQ Manager is free to use and its source is private. This page distributes its c
 
 ## 下载与安装 / Download and installation
 
-1.0.36 Stable · 2026-12-18
+1.0.37 Stable · 2026-12-26
+
+已安装旧版管理器的朋友，请下载并替换管理器程序，才能在左侧看到 QQ提词器。已安装的其他插件无需重装。Mac 通用版已在 macOS 15.8.3 的 Apple 芯片和 Intel 环境中验证启动。
+
+To see QQ Lyric Cue in the sidebar, replace the old manager with this release. Your installed plug-ins can stay in place. The universal Mac app was tested on both Apple silicon and Intel with macOS 15.8.3.
 
 | 平台 / Platform | 文件 / Download |
 | --- | --- |
-| Windows x64 独立程序 | [QQManager-1.0.36-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.36/QQManager-1.0.36-Windows-x64.exe) |
-| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.36-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.36/QQManager-1.0.36-macOS-Universal.dmg) |
-| 中文安装说明 | [QQManager-1.0.36-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.36/QQManager-1.0.36-Guide-ZH.txt) |
-| English installation guide | [QQManager-1.0.36-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.36/QQManager-1.0.36-Guide-EN.txt) |
+| Windows x64 独立程序 | [QQManager-1.0.37-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.37/QQManager-1.0.37-Windows-x64.exe) |
+| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.37-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.37/QQManager-1.0.37-macOS-Universal.dmg) |
+| 中文安装说明 | [QQManager-1.0.37-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.37/QQManager-1.0.37-Guide-ZH.txt) |
+| English installation guide | [QQManager-1.0.37-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.37/QQManager-1.0.37-Guide-EN.txt) |
 
 Windows x64 使用 .NET Framework 4.x，双击 EXE 即可运行。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
 
@@ -118,6 +126,7 @@ On Windows x64, run the EXE with .NET Framework 4.x. On Mac, open the DMG and dr
 | 1.0.34 Stable | 插件护士换上了能看清处理前后频谱和波形的配图。点「阅读完整介绍」可查看 13 项功能。超级压缩和超级分段压缩在同一页介绍全频与分段处理、削峰、限幅和侧链。联网检查更新即可获取新版文字。 | The new ChainScope image shows the spectrum and waveform before and after processing. Open the full description to see all 13 features. One page covers both compressors, including full-band and multiband processing, clipping, limiting and sidechains. Check for updates online to load the revised text. |
 | 1.0.35 | Mac 版把产品目录、介绍、配图和下载按钮放到了与 Windows 版相同的位置。缩小窗口后仍可切换完整版和 Lite 版，查看安装图解和权限帮助。此版仅在 Mac 上验证，未单独公开发布。 | On Mac, the catalog, descriptions, images and download buttons now follow the Windows layout. Full and Lite selection, installation diagrams and permission help remain available in a smaller window. This Mac build was tested but not released separately. |
 | 1.0.36 Stable | Windows 和 Mac 都已更新 QQ爸爸的安装图解与 DAW 支持表。Mac 首次安装完整版要下载本体和分轨资源两个 ZIP。原有资源完整兼容时只更新本体，Lite 只需一个安装包。两版各有自己的 Agent ZIP。管理器已内置 QQ爸爸 1.5.6 的资料。 | Windows and Mac now include updated installation instructions and DAW support for QQ Daddy 1.5.6. First-time Mac Full users need the app and stem resources as two ZIPs. If compatible resources are intact, update only the app. Lite uses one installer. Each edition has its own Agent ZIP. |
+| 1.0.37 Stable | QQ管理器 1.0.37 新增「QQ提词器（QQ Lyric Cue）」，在产品目录里排在 QQ爸爸下方。可以查看提词画面、下载安装包和中文安装说明、检查更新或卸载插件。Windows 支持 VST3，Mac 可单选 VST3、AU 或两者。原有工程请选用原来的插件格式。Windows 版在 QQ爸爸支持表中选择「实时 MCP 真机实测」时可能漏列 Cubase。选择「全部 DAW 和文件」，搜索 Cubase 即可查看。 | QQ Manager 1.0.37 adds QQ Lyric Cue below QQ Daddy. Preview the singer display, download the installer and Chinese setup guide, check for updates or uninstall the plug-in. Windows uses VST3. On Mac, select VST3, AU or both. Keep the format used by existing projects. The Windows QQ Daddy support table may omit Cubase under the real-time MCP hardware-tested filter. Choose all DAWs and files and search for Cubase. |
 
 ## 历史版本 / Previous releases
 
