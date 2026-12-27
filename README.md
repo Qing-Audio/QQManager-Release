@@ -54,9 +54,9 @@ Super Compression and Super Multiband Compression now share a page. Download one
 
 To uninstall a product, select it, click 卸载 (Uninstall) and confirm the name. Windows runs the product uninstaller or removes its files. On Mac, its applications and plug-ins move to the Trash.
 
-点「检查产品更新」，就能读取最新的产品介绍和各版本更新记录。连不上 GitHub 时，管理器会尝试免费镜像。如果镜像连不上或仍显示旧资料，可从百度网盘「管理器资料」下载 QQManager-product-info.json，打开「版本更新记录」，点「导入产品资料」。导入后断网也能查看。
+点「检查产品更新」，就能读取最新的产品介绍、各版本更新记录，以及 QQ爸爸的 DAW 简表和使用说明。连不上 GitHub 时，管理器会尝试免费镜像。如果镜像连不上或仍显示旧资料，可从百度网盘「管理器资料」下载 QQManager-product-info.json，打开「版本更新记录」，点「导入产品资料」。导入后断网也能查看。
 
-Click Check for updates to refresh product descriptions and version history. If GitHub is unreachable, the manager tries a free mirror. If the mirror is unavailable or still shows older information, download QQManager-product-info.json from the 管理器资料 folder on Baidu Netdisk. Choose 版本更新记录 → 导入产品资料 to import it for offline reading.
+Click Check for updates to refresh product descriptions, version history, the QQ Daddy DAW summary and its download guide. If GitHub is unreachable, the manager tries a free mirror. If the mirror is unavailable or still shows older information, download QQManager-product-info.json from the 管理器资料 folder on Baidu Netdisk. Choose 版本更新记录 → 导入产品资料 to import it for offline reading.
 
 ![QQ爸爸 Windows 完整版下载图解 / Downloading QQ Daddy Full for Windows](images/QQManager-1.0.32.png)
 
@@ -68,18 +68,18 @@ QQ Manager is free to use and its source is private. This page distributes its c
 
 ## 下载与安装 / Download and installation
 
-1.0.38 Stable · 2026-12-27
+1.0.39 Stable · 2026-12-27
 
-这次只需替换 QQ管理器。在 QQ爸爸的完整版和 Lite 版里，点「DAW 支持表」就能直接看表。管理器会先核对本机的表，找不到对应版本时会用内置或随产品资料更新的表。Windows 修复了筛选「实时 MCP 真机实测」时漏掉 Cubase 的问题。Mac 现在能分别核对本体和分轨资源安装器的版本，已有完整兼容资源时只需更新本体。
+这次只需替换 QQ管理器。QQ爸爸的「离线编辑与 MCP 支持表」和「使用与下载说明」现在能随产品资料一起更新。新增 DAW 支持时，点「检查产品更新」就能看到，不用再升级管理器。断网时可以查看上次收到的资料。
 
-Replace only the manager. In QQ Daddy Full and Lite, the DAW support link now opens the table directly. The manager checks local files first, then uses a matching bundled or signed catalog copy. The Windows real-time MCP filter now includes Cubase. On Mac, the app and stem resource installer versions are checked separately, so users with complete, compatible resources only need the app update.
+Only QQ Manager needs updating. The QQ Daddy DAW and MCP summary and download guide now refresh with the product catalog. Select Check for updates to see newly supported DAWs without updating QQ Manager. The last verified copy stays available offline.
 
 | 平台 / Platform | 文件 / Download |
 | --- | --- |
-| Windows x64 独立程序 | [QQManager-1.0.38-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.38/QQManager-1.0.38-Windows-x64.exe) |
-| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.38-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.38/QQManager-1.0.38-macOS-Universal.dmg) |
-| 中文安装说明 | [QQManager-1.0.38-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.38/QQManager-1.0.38-Guide-ZH.txt) |
-| English installation guide | [QQManager-1.0.38-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.38/QQManager-1.0.38-Guide-EN.txt) |
+| Windows x64 独立程序 | [QQManager-1.0.39-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.39/QQManager-1.0.39-Windows-x64.exe) |
+| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.39-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.39/QQManager-1.0.39-macOS-Universal.dmg) |
+| 中文安装说明 | [QQManager-1.0.39-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.39/QQManager-1.0.39-Guide-ZH.txt) |
+| English installation guide | [QQManager-1.0.39-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.39/QQManager-1.0.39-Guide-EN.txt) |
 
 Windows x64 使用 .NET Framework 4.x，双击 EXE 即可运行。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
 
@@ -128,6 +128,7 @@ On Windows x64, run the EXE with .NET Framework 4.x. On Mac, open the DMG and dr
 | 1.0.36 Stable | Windows 和 Mac 都已更新 QQ爸爸的安装图解与 DAW 支持表。Mac 首次安装完整版要下载本体和分轨资源两个 ZIP。原有资源完整兼容时只更新本体，Lite 只需一个安装包。两版各有自己的 Agent ZIP。管理器已内置 QQ爸爸 1.5.6 的资料。 | Windows and Mac now include updated installation instructions and DAW support for QQ Daddy 1.5.6. First-time Mac Full users need the app and stem resources as two ZIPs. If compatible resources are intact, update only the app. Lite uses one installer. Each edition has its own Agent ZIP. |
 | 1.0.37 Stable | QQ管理器 1.0.37 新增「QQ提词器（QQ Lyric Cue）」，在产品目录里排在 QQ爸爸下方。可以查看提词画面、下载安装包和中文安装说明、检查更新或卸载插件。Windows 支持 VST3，Mac 可单选 VST3、AU 或两者。原有工程请选用原来的插件格式。Windows 版在 QQ爸爸支持表中选择「实时 MCP 真机实测」时可能漏列 Cubase。选择「全部 DAW 和文件」，搜索 Cubase 即可查看。 | QQ Manager 1.0.37 adds QQ Lyric Cue below QQ Daddy. Preview the singer display, download the installer and Chinese setup guide, check for updates or uninstall the plug-in. Windows uses VST3. On Mac, select VST3, AU or both. Keep the format used by existing projects. The Windows QQ Daddy support table may omit Cubase under the real-time MCP hardware-tested filter. Choose all DAWs and files and search for Cubase. |
 | 1.0.38 Stable | 在 QQ爸爸的完整版和 Lite 版里，点「DAW 支持表」就能直接看表。管理器会先核对本机的表，找不到对应版本时会用内置或随产品资料更新的表。Windows 修复了筛选「实时 MCP 真机实测」时漏掉 Cubase 的问题。Mac 现在能分别核对本体和分轨资源安装器的版本，已有完整兼容资源时只需更新本体。 | In QQ Daddy Full and Lite, the DAW support link now opens the table directly. The manager checks local files first, then uses a matching bundled or signed catalog copy. The Windows real-time MCP filter now includes Cubase. On Mac, the app and stem resource installer versions are checked separately, so users with complete, compatible resources only need the app update. |
+| 1.0.39 Stable | QQ爸爸的「离线编辑与 MCP 支持表」和「使用与下载说明」现在能随产品资料一起更新。新增 DAW 支持时，点「检查产品更新」就能看到，不用再升级管理器。断网时可以查看上次收到的资料。 | The QQ Daddy DAW and MCP summary and download guide now refresh with the product catalog. Select Check for updates to see newly supported DAWs without updating QQ Manager. The last verified copy stays available offline. |
 
 ## 历史版本 / Previous releases
 
