@@ -1,16 +1,16 @@
 ## QQ管理器 / QQ Manager
 
-从同一个窗口查看子青的音频软件和插件、阅读介绍与更新记录，下载并校验适合本机的安装文件。QQ爸爸从管理器里的百度网盘入口领取。
+从同一个窗口查看子青的音频软件和插件，读介绍、查更新、下载安装包。QQ爸爸的本体和资料可以从百度网盘或 GitHub 下载，分轨资源仍在百度网盘。
 
-Browse Ziqing’s audio tools and plug-ins, read their release notes, and download and verify packages for your platform. To get QQ Daddy, use the Baidu Netdisk entry in the manager.
+Browse Ziqing’s audio apps and plug-ins, check for updates and get the installer for your system. QQ Daddy applications and documentation are available from Baidu Netdisk and GitHub. Stem resources remain on Baidu Netdisk.
 
 录音时要给歌手看词，在左侧选「QQ提词器」。它跟着工程显示拍点、当前句和下一句。主唱、和声可以分开排。歌手可以用独立屏幕，也可以在同一局域网内用手机扫码看词。
 
 Select QQ Lyric Cue in the sidebar to display lyrics for a recording session. Beats and lines follow the project, with separate parts for lead and backing vocals. Singers can see the current and next lines on a second display or scan a QR code on a phone on the same local network.
 
-Mac 和 Windows 现在都在左边选产品，在右边看介绍、配图和版本记录，下载和安装按钮在下方。打开 QQ爸爸，先选完整版或 Lite 版，就能看到自己需要下载的文件。用 Agent 的朋友，记得另下对应版本的《请把这个喂给agent.zip》。
+Windows 和 Mac 都在左边选产品，右边看介绍、配图和版本记录。点「QQ爸爸」，选完整版或 Lite 版，管理器会告诉你这次要下哪些文件。
 
-On Mac and Windows, choose a product on the left, read its description and release notes on the right, and use the download and installation buttons below. Select Full or Lite on the QQ Daddy page to see which files you need. If you use an Agent, also download the matching 请把这个喂给agent.zip for your edition.
+On Windows and Mac, select a product on the left to see its description, screenshots and version history on the right. Select QQ Daddy Full or Lite to see which files you need.
 
 Mac 安装 QQ爸爸时提示「没有访问许可」，怎么办？先看弹窗里写的是哪个文件夹。点 QQ爸爸页的「安装权限帮助」，或在安装图解第 3 步按文件夹名称选对应的按钮。完整版和 Lite 版都能用。
 
@@ -22,9 +22,9 @@ If macOS denies access while installing QQ Daddy Full or Lite, check the folder 
 - **Applications** — Click 改安装位置, copy `~/Applications` into the app destination field and click Install.
 - **VST3 or Components** — Keep the app location. Click 检查旧插件 and follow the guide to find and back up the old QQ Daddy plug-ins in Finder before reinstalling. On a shared Mac, contact your administrator first. QQ Manager leaves folder permissions unchanged.
 
-第一次装 QQ爸爸，网盘里哪几个文件要下？选好完整版或 Lite 版，Windows 点「安装图解 ↓」，Mac 点「下载与安装图解 ↓」。图里打勾的就是 Windows 用户要下的文件。点图解里的目录链接，去百度网盘下载，再手动安装。
+下载 QQ爸爸，点「GitHub下载 ↗」就能打开对应版本的发布页。Windows 选 EXE，Mac 选 Universal ZIP。Lite 版的本体文件名带 Lite。第一次装完整版，还得从百度网盘下分轨资源。也可以全部从百度网盘下载，点「安装图解 ↓」查看步骤。
 
-Which files do I need for QQ Daddy? Choose Full or Lite, then click 安装图解 ↓ on Windows or 下载与安装图解 ↓ on Mac. The Windows diagram marks the files to select. Follow the folder links, download the files from Baidu Netdisk and run the installer yourself.
+For QQ Daddy, click GitHub下载 ↗ to open the matching release. Choose the Windows EXE or Mac Universal ZIP. Lite installers include Lite in the filename. For a first installation of Full, get the stem resources from Baidu Netdisk as well. You can also download everything from Baidu Netdisk using the illustrated installation guide.
 
 Windows 装完整版，把分轨资源安装器和 StemResources 文件夹放在一起，里面的 ZIP 不用解压。Mac 版 QQ爸爸需要 macOS 13.3 或更高版本。第一次装完整版，在「完整版 → macOS」下载本体和分轨资源两个 ZIP，解压到同一文件夹，再打开 Install QQ Daddy。Apple 芯片和 Intel 用同一套文件。
 
@@ -38,9 +38,9 @@ QQ爸爸的本体装在电脑里，几 GB 的分轨资源放在移动硬盘上�
 
 If you keep QQ Daddy Full on your computer and its stem resources on an external drive, QQ Manager checks them separately. When only the app changes, skip the resource download. Reconnect the drive before checking. Lite needs just one installer.
 
-QQ爸爸的 Agent ZIP 在哪儿下？先选完整版或 Lite 版，点安装包旁边的「下载 Agent ZIP」或「更新 Agent ZIP」。在打开的百度网盘目录里，下载《请把这个喂给agent.zip》，整个发给 Agent。两版文件同名，内容不同。显示「已是最新」时，点一下就能找到本机文件。如果网盘版本比你的旧，先保留你电脑里的文件。
+用 Agent 的朋友，先选好完整版或 Lite 版。点「下载 Agent ZIP」或「更新 Agent ZIP」，在百度网盘里下《请把这个喂给agent.zip》。用 GitHub 就选文件名以 Full-Agent.zip 或 Lite-Agent.zip 结尾的那一份，整包发给 Agent。两边下的文件都不用改名，资料存在别处时点「其他目录…」选中它所在的文件夹。
 
-Where do I get the Agent ZIP? Choose Full or Lite and click 下载 Agent ZIP (Download) or 更新 Agent ZIP (Update) next to the installer. In the Baidu Netdisk folder that opens, download 请把这个喂给agent.zip and send the entire ZIP to your Agent. The files have the same name but differ by edition. Click 已是最新 to locate a current copy. If the release on Baidu is older than your installed app, keep your local files.
+Select Full or Lite, then use the Agent ZIP button to get 请把这个喂给agent.zip from that edition’s Baidu Netdisk folder. On GitHub, choose the file ending in Full-Agent.zip or Lite-Agent.zip. Send the entire archive to your Agent. Keep its original filename. If you saved the files elsewhere, click 其他目录… and select their folder.
 
 选好 QQ爸爸完整版或 Lite 版，点「DAW 支持表」，浏览器会直接打开表格。离线编辑、实时 MCP 和工程迁徙分开列出，可以查到哪些操作已在真机验证，哪些还在试验。
 
@@ -58,7 +58,7 @@ To uninstall a product, select it, click 卸载 (Uninstall) and confirm the name
 
 Choose Check for updates to refresh descriptions, screenshots, version history and the QQ Daddy DAW summary and guide. If GitHub is unavailable, QQ Manager tries a free mirror. If the information is still out of date, download QQManager-product-info.json and the artwork folder from 管理器资料 on Baidu Netdisk. Keep them side by side, then choose 版本更新记录 → 导入产品资料 and select the JSON file. The JSON alone updates the text.
 
-![QQ爸爸 Windows 完整版下载图解 / Downloading QQ Daddy Full for Windows](images/QQManager-1.0.32.png)
+![QQ爸爸 Windows 完整版下载图解 / Downloading QQ Daddy Full for Windows](images/QQManager-1.0.42.png)
 
 ![QQ Host Bridge 人声效果器链示例 / Example vocal effects chain in QQ Host Bridge](artwork/43a79f6dd0e24537e42bc01b833364c0c12871bf6ecbaa464836cf2cebad06ff.png)
 
@@ -70,18 +70,18 @@ QQ Manager is free to use and its source is private. This page distributes its c
 
 ## 下载与安装 / Download and installation
 
-1.0.41 Stable · 2026-12-27
+1.0.42 Stable · 2026-12-28
 
-这次只需更新 QQ管理器。以后产品换了配图，打开管理器或点「检查产品更新」就能看到新图。只下载换过的图片，断网也能看。QQ Host 的配图换成了 Bridge 主机架里的一条人声效果器链。
+QQ爸爸新增「GitHub下载 ↗」，打开当前版本的发布页。百度网盘仍能分别下载本体、分轨资源和 Agent ZIP。两处下载的 Agent ZIP、使用说明书和 DAW 支持表都可直接核对。 已装好分轨资源的朋友不用重下。
 
-Only QQ Manager needs updating. From this version on, launch the manager or choose Check for updates to see new product images. It downloads only the images that changed and keeps them available offline. The QQ Host page now shows a vocal effects chain in the main Bridge rack.
+QQ Daddy now links to the matching GitHub release. Baidu retains separate app, stem resources and Agent ZIP downloads. The manager recognizes Agent ZIPs, manuals and DAW tables from either source. Keep your compatible stem resources.
 
 | 平台 / Platform | 文件 / Download |
 | --- | --- |
-| Windows x64 独立程序 | [QQManager-1.0.41-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.41/QQManager-1.0.41-Windows-x64.exe) |
-| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.41-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.41/QQManager-1.0.41-macOS-Universal.dmg) |
-| 中文安装说明 | [QQManager-1.0.41-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.41/QQManager-1.0.41-Guide-ZH.txt) |
-| English installation guide | [QQManager-1.0.41-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.41/QQManager-1.0.41-Guide-EN.txt) |
+| Windows x64 独立程序 | [QQManager-1.0.42-Windows-x64.exe](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.42/QQManager-1.0.42-Windows-x64.exe) |
+| macOS 13+ · Apple 芯片和 Intel / Universal app | [QQManager-1.0.42-macOS-Universal.dmg](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.42/QQManager-1.0.42-macOS-Universal.dmg) |
+| 中文安装说明 | [QQManager-1.0.42-Guide-ZH.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.42/QQManager-1.0.42-Guide-ZH.txt) |
+| English installation guide | [QQManager-1.0.42-Guide-EN.txt](https://github.com/Qing-Audio/QQManager-Release/releases/download/v1.0.42/QQManager-1.0.42-Guide-EN.txt) |
 
 Windows x64 使用 .NET Framework 4.x，双击 EXE 即可运行。Mac 打开 DMG，将 App 拖入「应用程序」。升级前先退出旧版。Mac 版未经 Apple 公证，首次打开可能需要在「隐私与安全性」确认。在线服务无法连接时，界面会提示暂时无法确认最新版。没有 VPN 的用户可从管理器的百度网盘入口取包。
 
@@ -133,6 +133,7 @@ On Windows x64, run the EXE with .NET Framework 4.x. On Mac, open the DMG and dr
 | 1.0.39 Stable | QQ爸爸的「离线编辑与 MCP 支持表」和「使用与下载说明」现在能随产品资料一起更新。新增 DAW 支持时，点「检查产品更新」就能看到，不用再升级管理器。断网时可以查看上次收到的资料。 | The QQ Daddy DAW and MCP summary and download guide now refresh with the product catalog. Select Check for updates to see newly supported DAWs without updating QQ Manager. The last verified copy stays available offline. |
 | 1.0.40 | QQ Host 配图改为 Bridge 主机架里的一条人声效果器链，删去过时的手册下载提示。 | The QQ Host page now shows a vocal effects chain in the main Bridge rack. Removed an outdated manual download notice. |
 | 1.0.41 Stable | 已收录产品的配图可随资料更新，支持离线看图和从网盘导入。 | Existing product images can refresh with the catalog, with offline viewing and local import. |
+| 1.0.42 Stable | QQ爸爸新增「GitHub下载 ↗」，打开当前版本的发布页。百度网盘仍能分别下载本体、分轨资源和 Agent ZIP。两处下载的 Agent ZIP、使用说明书和 DAW 支持表都可直接核对。 | QQ Daddy now links to the matching GitHub release. Baidu retains separate app, stem resources and Agent ZIP downloads. The manager recognizes Agent ZIPs, manuals and DAW tables from either source. |
 
 ## 历史版本 / Previous releases
 
